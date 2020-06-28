@@ -1,7 +1,7 @@
 # Welcome to the katana wiki!
-
-## What is katana? 
 Katana is a template designed to give a kick-start for Non-dev ops machine learning engineers and swiftly getting started with developing your first machine learning API
+
+![](https://user-images.githubusercontent.com/24438869/77542611-78f61b80-6ecc-11ea-9c99-30f1315927b0.png)
 
 ## Prerequisites
 1. Understanding of Git
